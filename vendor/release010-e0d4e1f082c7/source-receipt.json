@@ -1,0 +1,165 @@
+{
+  "package": "@ifsoul/adapter-sdk",
+  "version": "0.10.0",
+  "archive": "release010-e0d4e1f082c7/ifsoul-adapter-sdk-0.10.0.tgz",
+  "sha256": "e0d4e1f082c774b96a217704727899e42df5e4bae97547b7ef635287b8ec350b",
+  "baseCommit": "a010204622708c6cada8012974e9ba97857284a1",
+  "sources": [
+    {
+      "path": ".github/workflows/checks.yml",
+      "sha256": "75f13e045c90617629611028821132cd50579d7f8ee2eace827da7e23afb012d"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "019aa704fc68aac67a01898ca00d9cccb5582f5d3a1761fb0131c86da25d5a08"
+    },
+    {
+      "path": ".npmrc",
+      "sha256": "2114d436e923579b7bd7472ccc3b72c42e9ce21ff20aff663315e7d5a9060e40"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "README.md",
+      "sha256": "365f45840f5daef7a1f4cdc397d2f584ce9b93e0d9e05b603a31b03657b2a120"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "bd0eb00377510820ad0893a9e33cc2447f1a301d55546b3cfb12c81a3c979ff5"
+    },
+    {
+      "path": "apps/test-host/README.md",
+      "sha256": "3dd08e1a95e8158815dd8a689aac5bc6be254c360d1e4e4659bd98ec7700e8c2"
+    },
+    {
+      "path": "apps/test-host/src/capabilities.ts",
+      "sha256": "cbc89c615cd6e4803ed2de5560e27b4807abf9e30ffcdb0e95c8baef9f43327e"
+    },
+    {
+      "path": "apps/test-host/src/index.ts",
+      "sha256": "841e1d9903208dc3ec7d114d9cff524b33d7efffbfb289030f9702bb4ef38995"
+    },
+    {
+      "path": "docs/behavior.md",
+      "sha256": "9fbb2f2735e2be307a12924cc087ecf9bc696da42e810109f2517f9e5a9408e2"
+    },
+    {
+      "path": "docs/compatibility.md",
+      "sha256": "60dbae1da397bab5fddb2655a2d3dcb6e10f8b56d8f8ea233a1f2e96c72557e2"
+    },
+    {
+      "path": "docs/deployment.md",
+      "sha256": "840b9bc8900f23db1d7a557aaa172f81ddd40f00b0c11c46c642242b662c327b"
+    },
+    {
+      "path": "docs/group-scheduler.md",
+      "sha256": "5bdd74f52173968ac998f768f9163058f37fd19b179bac89c70a92fb2dc664f9"
+    },
+    {
+      "path": "docs/host-capabilities.md",
+      "sha256": "b99464686f7a60cead69fdb4076834dd87bdd03d750bf4bb2cd9315953d1dca6"
+    },
+    {
+      "path": "docs/mineflayer-bridge.md",
+      "sha256": "4df37301f5444d0598f370d6bc36556fc4dcb92fecdc1bede148623a2212ec05"
+    },
+    {
+      "path": "docs/resource-budgets.md",
+      "sha256": "0c81e3b46fc36afec3d1aa1b141668e8fa895ad60d457f507b280246a10742bd"
+    },
+    {
+      "path": "docs/sessions.md",
+      "sha256": "ed9fa7f3622fe7a08f12777ef7a86d8fe12c8b9c60527ab62d690cb08ec7fe2d"
+    },
+    {
+      "path": "package.json",
+      "sha256": "cab806745f8860e5f4a63d6847bf770494e807b526050c9e839d69572fcfcb38"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "2e0a724a7c02651db98fcce1ea61369a2cc26d8e7e8a1244a10f8724c1c6d21c"
+    },
+    {
+      "path": "release.json",
+      "sha256": "fc7f8b7420a8fecfb32b1ecc1e8894ced0a909ba13ab93394326b31b152edfa9"
+    },
+    {
+      "path": "scripts/check-version.mjs",
+      "sha256": "6262417519dd5e4a606bb83548b627fb1f27deb898a588981443c311e0e92668"
+    },
+    {
+      "path": "src/adventure.ts",
+      "sha256": "1ba21a0659a3c5caf7c499a7092bf6249b6ccf3c4b628d42c6c4993ba93c9c40"
+    },
+    {
+      "path": "src/behavior.ts",
+      "sha256": "560ae78c5ec4ce4b813294206e6bead9296420af96b5970c65efd59392f7a62e"
+    },
+    {
+      "path": "src/bridge.ts",
+      "sha256": "5164af505b10cb9936a33739135361ad80842ba689d3976f721aac0edf39482b"
+    },
+    {
+      "path": "src/capabilities.ts",
+      "sha256": "4105611da6dc8036ac841cc3c4ef4f6188ac9384e6da7111a4310aa4c9a15cdf"
+    },
+    {
+      "path": "src/game-host.ts",
+      "sha256": "712b5962a257e800d74f12412c66a0fcef03d1eec6c6dd82d0adcfbfb256ddbb"
+    },
+    {
+      "path": "src/host-port.ts",
+      "sha256": "5c30cfe39cdb926a7c33bfea39826c93da7408f383036b2c8ddd12439ce8da65"
+    },
+    {
+      "path": "src/index.ts",
+      "sha256": "20419f3e39480790a4287e091e1a9c44f7faa55aeede31d011e96aa4549928a0"
+    },
+    {
+      "path": "src/port.ts",
+      "sha256": "8441e5a2de097da838cc1215a9a481cb54fe692f00124f80d6e9b50e5dc6cc94"
+    },
+    {
+      "path": "src/resource-policy.ts",
+      "sha256": "c79ec1054490c53bef3b9fd792807fe1586508e42ce7e1762666891e40bb1b55"
+    },
+    {
+      "path": "src/scheduler.ts",
+      "sha256": "cc816651405eb590ca48483850c72d001d15579a3fc3dc79c04908d73dc32590"
+    },
+    {
+      "path": "src/session.ts",
+      "sha256": "873486a281c8df4e45ff0b7c33eef47facd1328799e4462c04c8f86c5d37b706"
+    },
+    {
+      "path": "tests/capabilities.test.ts",
+      "sha256": "f04a0fe972d5c167b246212eca42bd2ed1abbb5834befe53006229cd1c7b18de"
+    },
+    {
+      "path": "tests/resource-policy.test.ts",
+      "sha256": "19ae56aed1f2bab9934bc0340e672ce415b0600385433d50d0c72cb1c1b041e9"
+    },
+    {
+      "path": "tests/sdk.test.ts",
+      "sha256": "82594f093198d75b7a0e2bb960f31424c8b294ba5582ba619c85c3057393dbfc"
+    },
+    {
+      "path": "tests/tooling/sdk-package.test.mjs",
+      "sha256": "7378ef1adbafe88945ad3b86a92122e96d1d773d21f6221af22363afec902039"
+    },
+    {
+      "path": "tests/versioning.test.ts",
+      "sha256": "75d5d7559c360942963c287ca554957310780f85892526fa3d42273012d339f1"
+    },
+    {
+      "path": "tsconfig.build.json",
+      "sha256": "6d9ff813dd79f83f94a0112d44315d8bdef7bb8188653a316fa1216db5765f31"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "99dcaa5f14b4b6f28ae8c1172c64761171cfa601a8594e8ed6b4bb8c4a8a62db"
+    }
+  ]
+}

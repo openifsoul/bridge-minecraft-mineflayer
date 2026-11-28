@@ -11,6 +11,7 @@ export function attachConnector(bot, config, transport, receipt = () => {}) {
     active = false;
   let lastAccepted = -Infinity,
     calls = 0,
+    sends = 0,
     dimension;
   let updatingConsent = false;
   const queue = [],
@@ -231,6 +232,7 @@ export function attachConnector(bot, config, transport, receipt = () => {}) {
           if (config.canSpeak && !(await config.canSpeak())) continue;
           if (!ready || stopped || item.epoch !== epoch || !binding(item.name)) continue;
           bot.whisper(item.name, text);
+          sends++;
           current.report({
             id: randomUUID(),
             summary:
@@ -398,6 +400,7 @@ export function attachConnector(bot, config, transport, receipt = () => {}) {
         queued: queue.length,
         active,
         calls,
+        sends,
         ...(config.actions ? { acting: actions.acting } : {}),
       };
     },
